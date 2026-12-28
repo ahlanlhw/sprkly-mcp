@@ -1,8 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.sprkly/sprkly",
-  "description": "Schedule and post to Instagram, TikTok, YouTube, Threads, Facebook, X, LinkedIn and more.",
-  "version": "1.1.0",
+  "title": "sprkly",
+  "description": "Schedule posts to Instagram, TikTok, YouTube, Threads, Facebook and 5 more. Reply and see results.",
+  "version": "1.9.0",
   "websiteUrl": "https://sprkly.app",
   "repository": {
     "url": "https://github.com/ahlanlhw/sprkly-mcp",
