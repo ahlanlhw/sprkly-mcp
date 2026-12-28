@@ -3,7 +3,7 @@
   "name": "app.sprkly/sprkly",
   "title": "sprkly",
   "description": "Schedule posts to Instagram, TikTok, YouTube, Threads, Facebook and 5 more. Reply and see results.",
-  "version": "1.9.0",
+  "version": "2.0.0",
   "websiteUrl": "https://sprkly.app",
   "repository": {
     "url": "https://github.com/ahlanlhw/sprkly-mcp",
